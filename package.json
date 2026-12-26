@@ -1,6 +1,6 @@
 {
   "name": "xac_menu",
-  "version": "0.0.20261225143319",
+  "version": "0.0.20261226135903",
   "exports": {
     "node": {
       "import": "./node.mjs",
